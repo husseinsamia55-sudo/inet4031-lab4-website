@@ -1,16 +1,11 @@
-# INET4031 - Module 6 - Working with Remote Systems
+# INET 4031 Lab 4 Website
 
-## Instructions, files, code for Lab 6.
+This repository was created for Lab 4 of INET 4031.  
+It contains a simple webpage that uses **HTML** and **JavaScript** to demonstrate interactivity.
 
-What if you aren't nearby the computer you need to work on?
+The webpage includes:
+- A heading and text customized by Samia
+- Buttons that turn a lightbulb image on and off
+- A background color that was updated to lavender
 
-Up until this point, our Lab activities have been accomplished by doing them on our laptops.
-
-In this activity we explore the concept of "servers."  Which typically aren't located where we are.
-
-We have to connect to them remotely
-
-This Lab explores that concept.
-
-
-
+The purpose of this repo is to practice cloning, editing, committing, and pushing code to GitHub, while also learning basic webpage structure.
